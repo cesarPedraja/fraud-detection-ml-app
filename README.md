@@ -36,6 +36,16 @@ Using a highly imbalanced dataset of real-world transactions, we tested differen
 ## 🚀 Streamlit Application
 A simple web app was built to interact with the trained model.
 
+<p align="center">
+  <img src="cesar_fraud_app.png" width="600" alt="Streamlit fraud detection demo">
+</p>
+
+Run locally with:
+```bash
+streamlit run fraud_detection_app.py
+```
+
+
 ## 📊 Key Visualizations
 
 <p align="center">
@@ -61,13 +71,3 @@ A simple web app was built to interact with the trained model.
 <p align="center">
   <img src="transaction_type_distribution.png" width="600" alt="Transaction Type Distribution">
 </p>
-
-<p align="center">
-  <img src="cesar_fraud_app.png" width="600" alt="cesar fraud app">
-</p>
-
-Run locally with:
-```bash
-streamlit run fraud_detection.py
-
-
